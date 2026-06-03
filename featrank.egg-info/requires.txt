@@ -1,0 +1,5 @@
+typer[all]>=0.9
+rich>=13
+scikit-learn>=1.2
+pandas>=1.5
+numpy>=1.23

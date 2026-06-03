@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "featrank"
+version = "0.1.0"
+description = "Feature importance ranker for tabular datasets — fast EDA before real modeling."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["feature importance", "EDA", "machine learning", "random forest", "tabular"]
+
+dependencies = [
+    "typer[all]>=0.9",
+    "rich>=13",
+    "scikit-learn>=1.2",
+    "pandas>=1.5",
+    "numpy>=1.23",
+]
+
+[project.scripts]
+featrank = "featrank.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["featrank*"]
